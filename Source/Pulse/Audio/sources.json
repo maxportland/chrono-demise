@@ -1,0 +1,93 @@
+{
+  "flow": "https://elevenlabs.io/app/flows/lc0eITr7wFdZyWCLvofD",
+  "generations": [
+    {
+      "source": "PulseBody1.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A single powerful sci-fi plasma pistol shot in an open field, immediate sharp percussive crack backed by a chunky low-mid punch, quick airy outdoor echo fading away. Close perspective, isolated game sound, one shot.",
+      "loop": false,
+      "prompt_influence": 0.39,
+      "requested_seconds": 1.12,
+      "seconds": 1.12,
+      "id": "UqD2fgKP9ew0yPBMUu3a",
+      "credits": 5.6112
+    },
+    {
+      "source": "PulseBody2.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A single powerful sci-fi plasma pistol shot in an open field, immediate sharp percussive crack backed by a chunky low-mid punch, quick airy outdoor echo fading away. Close perspective, isolated game sound, one shot.",
+      "loop": false,
+      "prompt_influence": 0.39,
+      "requested_seconds": 1.12,
+      "seconds": 1.12,
+      "id": "Pr2kmD0aYCoUUE8ssnlY",
+      "credits": 5.6112
+    },
+    {
+      "source": "PulseBody3.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A single powerful sci-fi plasma pistol shot in an open field, immediate sharp percussive crack backed by a chunky low-mid punch, quick airy outdoor echo fading away. Close perspective, isolated game sound, one shot.",
+      "loop": false,
+      "prompt_influence": 0.39,
+      "requested_seconds": 1.12,
+      "seconds": 1.12,
+      "id": "d1C0OHMSPP3LomK8m2kV",
+      "credits": 5.6112
+    },
+    {
+      "source": "PulseBody4.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A single powerful sci-fi plasma pistol shot in an open field, immediate sharp percussive crack backed by a chunky low-mid punch, quick airy outdoor echo fading away. Close perspective, isolated game sound, one shot.",
+      "loop": false,
+      "prompt_influence": 0.39,
+      "requested_seconds": 1.12,
+      "seconds": 1.12,
+      "id": "BobBLmTwIhAfqUNAnvFO",
+      "credits": 5.6112
+    },
+    {
+      "source": "PulseArc1.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One quick electrical arc snapping into a dense sci-fi energy pulse, brief bright downward pitch whip with a fine metallic fizz that dissipates immediately. Dry isolated close-up sound design.",
+      "loop": false,
+      "prompt_influence": 0.39,
+      "requested_seconds": 0.72,
+      "seconds": 0.72,
+      "id": "20U51iOFmKtmebUpAUR1",
+      "credits": 3.6072
+    },
+    {
+      "source": "PulseArc2.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One quick electrical arc snapping into a dense sci-fi energy pulse, brief bright downward pitch whip with a fine metallic fizz that dissipates immediately. Dry isolated close-up sound design.",
+      "loop": false,
+      "prompt_influence": 0.39,
+      "requested_seconds": 0.72,
+      "seconds": 0.72,
+      "id": "ljQT3B2bKrdv4ROFw21m",
+      "credits": 3.6072
+    },
+    {
+      "source": "PulseArc3.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One quick electrical arc snapping into a dense sci-fi energy pulse, brief bright downward pitch whip with a fine metallic fizz that dissipates immediately. Dry isolated close-up sound design.",
+      "loop": false,
+      "prompt_influence": 0.39,
+      "requested_seconds": 0.72,
+      "seconds": 0.72,
+      "id": "FP4pqd1gueRlN4mK8LVW",
+      "credits": 3.6072
+    },
+    {
+      "source": "PulseArc4.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One quick electrical arc snapping into a dense sci-fi energy pulse, brief bright downward pitch whip with a fine metallic fizz that dissipates immediately. Dry isolated close-up sound design.",
+      "loop": false,
+      "prompt_influence": 0.39,
+      "requested_seconds": 0.72,
+      "seconds": 0.72,
+      "id": "pbR1Wf00g0XD14PuzXgJ",
+      "credits": 3.6072
+    }
+  ]
+}

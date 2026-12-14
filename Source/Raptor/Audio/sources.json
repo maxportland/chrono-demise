@@ -1,0 +1,313 @@
+{
+  "flow": "https://elevenlabs.io/app/flows/paOQkeCy3euegaakmtLY",
+  "generations": [
+    {
+      "source": "Chatter1.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A small hunting dinosaur communicating with its pack, one quiet inquisitive sequence of two different hollow nasal chirrups and a throaty rolling trill, agile birdlike velociraptor, dry clear close game creature recording, isolated on silence.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 1.45,
+      "seconds": 1.44,
+      "id": "IDMqAP9xvl2FrYxREmvf",
+      "credits": 7.264499999999999
+    },
+    {
+      "source": "Chatter2.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A small hunting dinosaur communicating with its pack, one quiet inquisitive sequence of two different hollow nasal chirrups and a throaty rolling trill, agile birdlike velociraptor, dry clear close game creature recording, isolated on silence.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 1.45,
+      "seconds": 1.44,
+      "id": "rGJGVGzbBSZYF5CQWoy7",
+      "credits": 7.264499999999999
+    },
+    {
+      "source": "Chatter3.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A small hunting dinosaur communicating with its pack, one quiet inquisitive sequence of two different hollow nasal chirrups and a throaty rolling trill, agile birdlike velociraptor, dry clear close game creature recording, isolated on silence.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 1.45,
+      "seconds": 1.44,
+      "id": "3oGNOLqDHyLcQVl1ngFW",
+      "credits": 7.264499999999999
+    },
+    {
+      "source": "Chatter4.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A small hunting dinosaur communicating with its pack, one quiet inquisitive sequence of two different hollow nasal chirrups and a throaty rolling trill, agile birdlike velociraptor, dry clear close game creature recording, isolated on silence.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 1.45,
+      "seconds": 1.44,
+      "id": "of1HJecxbefkap7ZDAtW",
+      "credits": 7.264499999999999
+    },
+    {
+      "source": "Alarm1.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One urgent mid-high velociraptor hunting call, quick rising birdlike screech that breaks into a ragged throaty rasp. Menacing small dinosaur, realistic organic vocal cords. Immediate onset, close isolated creature vocal, dry, no other sounds.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 1.28,
+      "seconds": 1.24,
+      "id": "fZmiZO2F0N4bS5XdcSJ9",
+      "credits": 6.412799999999999
+    },
+    {
+      "source": "Alarm2.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One urgent mid-high velociraptor hunting call, quick rising birdlike screech that breaks into a ragged throaty rasp. Menacing small dinosaur, realistic organic vocal cords. Immediate onset, close isolated creature vocal, dry, no other sounds.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 1.28,
+      "seconds": 1.24,
+      "id": "HbSvnRZsJZpslXxMbeWo",
+      "credits": 6.412799999999999
+    },
+    {
+      "source": "Alarm3.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One urgent mid-high velociraptor hunting call, quick rising birdlike screech that breaks into a ragged throaty rasp. Menacing small dinosaur, realistic organic vocal cords. Immediate onset, close isolated creature vocal, dry, no other sounds.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 1.28,
+      "seconds": 1.24,
+      "id": "4goqXJpu6YZBb0daZfHi",
+      "credits": 6.412799999999999
+    },
+    {
+      "source": "Alarm4.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One urgent mid-high velociraptor hunting call, quick rising birdlike screech that breaks into a ragged throaty rasp. Menacing small dinosaur, realistic organic vocal cords. Immediate onset, close isolated creature vocal, dry, no other sounds.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 1.28,
+      "seconds": 1.24,
+      "id": "DsaUdOOoD9QQWtqXhtDa",
+      "credits": 6.412799999999999
+    },
+    {
+      "source": "Bite1.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A single agile velociraptor dinosaur attacking, vicious short hissed snarl with a sudden sharp clack of snapping jaws about a third of a second in. Fast close perspective, distinct teeth snap. Isolated, dry game foley.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 0.92,
+      "seconds": 0.92,
+      "id": "4bWoZDE4lVx9jp5sTUnW",
+      "credits": 4.6091999999999995
+    },
+    {
+      "source": "Bite2.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A single agile velociraptor dinosaur attacking, vicious short hissed snarl with a sudden sharp clack of snapping jaws about a third of a second in. Fast close perspective, distinct teeth snap. Isolated, dry game foley.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 0.92,
+      "seconds": 0.92,
+      "id": "yCaATnmMvaUf8b28Zqa0",
+      "credits": 4.6091999999999995
+    },
+    {
+      "source": "Bite3.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A single agile velociraptor dinosaur attacking, vicious short hissed snarl with a sudden sharp clack of snapping jaws about a third of a second in. Fast close perspective, distinct teeth snap. Isolated, dry game foley.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 0.92,
+      "seconds": 0.92,
+      "id": "7SLZGUxuS48cPPY8J4V4",
+      "credits": 4.6091999999999995
+    },
+    {
+      "source": "Bite4.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A single agile velociraptor dinosaur attacking, vicious short hissed snarl with a sudden sharp clack of snapping jaws about a third of a second in. Fast close perspective, distinct teeth snap. Isolated, dry game foley.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 0.92,
+      "seconds": 0.92,
+      "id": "6NhOESlaw1yEufhYB06R",
+      "credits": 4.6091999999999995
+    },
+    {
+      "source": "Hurt1.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One abrupt sharp startled yelp from a medium-sized velociraptor dinosaur, jumps upward in pitch then cuts off into a rasp, animal squawk crossed with a reptile growl. Expressive, short, immediate attack, isolated dry game creature sound.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 0.82,
+      "seconds": 0.8,
+      "id": "nShl5yMpOmtEMUQ4WR84",
+      "credits": 4.108199999999999
+    },
+    {
+      "source": "Hurt2.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One abrupt sharp startled yelp from a medium-sized velociraptor dinosaur, jumps upward in pitch then cuts off into a rasp, animal squawk crossed with a reptile growl. Expressive, short, immediate attack, isolated dry game creature sound.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 0.82,
+      "seconds": 0.8,
+      "id": "sTvJ8hoToRuhE8Jknzm0",
+      "credits": 4.108199999999999
+    },
+    {
+      "source": "Hurt3.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One abrupt sharp startled yelp from a medium-sized velociraptor dinosaur, jumps upward in pitch then cuts off into a rasp, animal squawk crossed with a reptile growl. Expressive, short, immediate attack, isolated dry game creature sound.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 0.82,
+      "seconds": 0.8,
+      "id": "xRY2PXo96X0u70Gjm8R3",
+      "credits": 4.108199999999999
+    },
+    {
+      "source": "Hurt4.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One abrupt sharp startled yelp from a medium-sized velociraptor dinosaur, jumps upward in pitch then cuts off into a rasp, animal squawk crossed with a reptile growl. Expressive, short, immediate attack, isolated dry game creature sound.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 0.82,
+      "seconds": 0.8,
+      "id": "MFEK9TXVNF1uQFhoceRV",
+      "credits": 4.108199999999999
+    },
+    {
+      "source": "Impact1.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A single sci-fi shield impact, tightly layered bassy whump and brilliant electrical crackle, brief glassy fizz of sparks falling away. Starts instantly, short punchy video game hit confirmation sound, isolated and dry.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 0.72,
+      "seconds": 0.72,
+      "id": "lvWlSex2ZljXX8RCz9hX",
+      "credits": 3.6072
+    },
+    {
+      "source": "Impact2.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A single sci-fi shield impact, tightly layered bassy whump and brilliant electrical crackle, brief glassy fizz of sparks falling away. Starts instantly, short punchy video game hit confirmation sound, isolated and dry.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 0.72,
+      "seconds": 0.72,
+      "id": "5BDfYViFnAKNcXiYCcB1",
+      "credits": 3.6072
+    },
+    {
+      "source": "Impact3.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A single sci-fi shield impact, tightly layered bassy whump and brilliant electrical crackle, brief glassy fizz of sparks falling away. Starts instantly, short punchy video game hit confirmation sound, isolated and dry.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 0.72,
+      "seconds": 0.72,
+      "id": "I0b02KioOXxXETz5iPvO",
+      "credits": 3.6072
+    },
+    {
+      "source": "Impact4.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A single sci-fi shield impact, tightly layered bassy whump and brilliant electrical crackle, brief glassy fizz of sparks falling away. Starts instantly, short punchy video game hit confirmation sound, isolated and dry.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 0.72,
+      "seconds": 0.72,
+      "id": "4F5pg9APyUKdrxMRlNgV",
+      "credits": 3.6072
+    },
+    {
+      "source": "Fall1.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A single medium-sized raptor dinosaur giving a final desperate screech that falls in pitch and trails into a rattly exhausted exhale. Organic strained throat with birdlike overtones. Dry isolated creature audio for a game, no background.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 1.65,
+      "seconds": 1.64,
+      "id": "bwrCsgSfx1l7WjrjiuhE",
+      "credits": 8.2665
+    },
+    {
+      "source": "Fall2.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A single medium-sized raptor dinosaur giving a final desperate screech that falls in pitch and trails into a rattly exhausted exhale. Organic strained throat with birdlike overtones. Dry isolated creature audio for a game, no background.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 1.65,
+      "seconds": 1.64,
+      "id": "4DCfFvFYIQeXRKoBfsqs",
+      "credits": 8.2665
+    },
+    {
+      "source": "Fall3.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A single medium-sized raptor dinosaur giving a final desperate screech that falls in pitch and trails into a rattly exhausted exhale. Organic strained throat with birdlike overtones. Dry isolated creature audio for a game, no background.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 1.65,
+      "seconds": 1.64,
+      "id": "yJL7HO0o1uClJRe7whXE",
+      "credits": 8.2665
+    },
+    {
+      "source": "Fall4.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "A single medium-sized raptor dinosaur giving a final desperate screech that falls in pitch and trails into a rattly exhausted exhale. Organic strained throat with birdlike overtones. Dry isolated creature audio for a game, no background.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 1.65,
+      "seconds": 1.64,
+      "id": "d0B4iAuVxPX9cYAVSPN8",
+      "credits": 8.2665
+    },
+    {
+      "source": "Step1.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One quick clawed animal foot landing on wet grassy dirt, soft compact low padded thock followed by short leafy grass scuff. Isolated single footstep, dry close-up foley, immediate onset, silence after.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 0.68,
+      "seconds": 0.6802494331065759,
+      "id": "CEP9G3IwSEMVQXZk2QTd",
+      "credits": 3.4068
+    },
+    {
+      "source": "Step2.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One quick clawed animal foot landing on wet grassy dirt, soft compact low padded thock followed by short leafy grass scuff. Isolated single footstep, dry close-up foley, immediate onset, silence after.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 0.68,
+      "seconds": 0.6802494331065759,
+      "id": "mS6FjYGweKuI1ohM5Gjp",
+      "credits": 3.4068
+    },
+    {
+      "source": "Step3.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One quick clawed animal foot landing on wet grassy dirt, soft compact low padded thock followed by short leafy grass scuff. Isolated single footstep, dry close-up foley, immediate onset, silence after.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 0.68,
+      "seconds": 0.6802494331065759,
+      "id": "d9azJ4suX2Jj0Z692Wfr",
+      "credits": 3.4068
+    },
+    {
+      "source": "Step4.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One quick clawed animal foot landing on wet grassy dirt, soft compact low padded thock followed by short leafy grass scuff. Isolated single footstep, dry close-up foley, immediate onset, silence after.",
+      "loop": false,
+      "prompt_influence": 0.41,
+      "requested_seconds": 0.68,
+      "seconds": 0.6802494331065759,
+      "id": "n5i20hGe9fz9gWcCnRU3",
+      "credits": 3.4068
+    }
+  ]
+}

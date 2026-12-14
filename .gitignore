@@ -1,0 +1,29 @@
+# Local work, build archives and previous versions
+/Backup/
+/build/
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+.env
+.env.*
+!.env.example
+
+# Unreal generates these directories locally
+/ChronoDemise/Binaries/
+/ChronoDemise/DerivedDataCache/
+/ChronoDemise/Intermediate/
+/ChronoDemise/Saved/
+/ChronoDemise/Content/Developers/
+/ChronoDemise/Plugins/**/Binaries/
+/ChronoDemise/Plugins/**/Intermediate/
+
+# IDE files
+.vs/
+.idea/
+.vscode/
+*.xcodeproj/
+*.xcworkspace/
+*.sln
+*.suo

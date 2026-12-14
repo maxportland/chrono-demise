@@ -1,0 +1,205 @@
+{
+  "flow": "https://elevenlabs.io/app/flows/lc0eITr7wFdZyWCLvofD",
+  "generations": [
+    {
+      "source": "Stride1.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Single massive dinosaur footstep on grassy soil, deep solid thud with a crisp turf crunch, close dry outdoor foley.",
+      "loop": false,
+      "requested_seconds": 0.82,
+      "seconds": 0.8,
+      "id": "YjqMfZNcjO3rqDA96xnd",
+      "credits": 4.108199999999999
+    },
+    {
+      "source": "Stride2.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Single massive dinosaur footstep on grassy soil, deep solid thud with a crisp turf crunch, close dry outdoor foley.",
+      "loop": false,
+      "requested_seconds": 0.82,
+      "seconds": 0.8,
+      "id": "8Z2ZVkKCXt4wMtfU5Yna",
+      "credits": 4.108199999999999
+    },
+    {
+      "source": "Stride3.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Single massive dinosaur footstep on grassy soil, deep solid thud with a crisp turf crunch, close dry outdoor foley.",
+      "loop": false,
+      "requested_seconds": 0.82,
+      "seconds": 0.8,
+      "id": "XgM7iJkuDWwEbfpRB66w",
+      "credits": 4.108199999999999
+    },
+    {
+      "source": "Stride4.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Single massive dinosaur footstep on grassy soil, deep solid thud with a crisp turf crunch, close dry outdoor foley.",
+      "loop": false,
+      "requested_seconds": 0.82,
+      "seconds": 0.8,
+      "id": "P6gwuzVCfGroLGoDsWuB",
+      "credits": 4.108199999999999
+    },
+    {
+      "source": "Wade1.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One huge animal foot stomps into a shallow puddle, sharp wet slap with a heavy splash and brief falling droplets, close perspective.",
+      "loop": false,
+      "requested_seconds": 1.15,
+      "seconds": 1.12,
+      "id": "zWhVTQwxfxjmvfqKFYwH",
+      "credits": 5.761499999999999
+    },
+    {
+      "source": "Wade2.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One huge animal foot stomps into a shallow puddle, sharp wet slap with a heavy splash and brief falling droplets, close perspective.",
+      "loop": false,
+      "requested_seconds": 1.15,
+      "seconds": 1.12,
+      "id": "CKJvLweXX1oFgNeBf9N9",
+      "credits": 5.761499999999999
+    },
+    {
+      "source": "Wade3.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One huge animal foot stomps into a shallow puddle, sharp wet slap with a heavy splash and brief falling droplets, close perspective.",
+      "loop": false,
+      "requested_seconds": 1.15,
+      "seconds": 1.12,
+      "id": "JHLGDHPmlUDLzIyqEztm",
+      "credits": 5.761499999999999
+    },
+    {
+      "source": "Wade4.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One huge animal foot stomps into a shallow puddle, sharp wet slap with a heavy splash and brief falling droplets, close perspective.",
+      "loop": false,
+      "requested_seconds": 1.15,
+      "seconds": 1.12,
+      "id": "CbYNmGKG9HgMFC4Z3r6U",
+      "credits": 5.761499999999999
+    },
+    {
+      "source": "Leap1.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One short powerful exertion grunt from an enormous reptile, low throaty growl and forceful breath, close and dry.",
+      "loop": false,
+      "requested_seconds": 1.1,
+      "seconds": 1.08,
+      "id": "dx0lvpZiVamFN84xjYFl",
+      "credits": 5.511
+    },
+    {
+      "source": "Leap2.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One short powerful exertion grunt from an enormous reptile, low throaty growl and forceful breath, close and dry.",
+      "loop": false,
+      "requested_seconds": 1.1,
+      "seconds": 1.08,
+      "id": "Yn8XxWHe4kqp87CzWL7k",
+      "credits": 5.511
+    },
+    {
+      "source": "Leap3.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One short powerful exertion grunt from an enormous reptile, low throaty growl and forceful breath, close and dry.",
+      "loop": false,
+      "requested_seconds": 1.1,
+      "seconds": 1.08,
+      "id": "veGaoXP0E0EXKNKwbVtS",
+      "credits": 5.511
+    },
+    {
+      "source": "Leap4.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One short powerful exertion grunt from an enormous reptile, low throaty growl and forceful breath, close and dry.",
+      "loop": false,
+      "requested_seconds": 1.1,
+      "seconds": 1.08,
+      "id": "G9F78f9P0pQG9qxas0bh",
+      "credits": 5.511
+    },
+    {
+      "source": "Land1.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One enormous heavy body landing on packed earth, punchy deep impact with a short rumbling decay and scattered dirt, close outdoor foley.",
+      "loop": false,
+      "requested_seconds": 1.25,
+      "seconds": 1.24,
+      "id": "D3UVF1JPfe6nRPTTbr50",
+      "credits": 6.262499999999999
+    },
+    {
+      "source": "Land2.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One enormous heavy body landing on packed earth, punchy deep impact with a short rumbling decay and scattered dirt, close outdoor foley.",
+      "loop": false,
+      "requested_seconds": 1.25,
+      "seconds": 1.24,
+      "id": "6BSQnYUdRa7x8GaiuNuj",
+      "credits": 6.262499999999999
+    },
+    {
+      "source": "Land3.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One enormous heavy body landing on packed earth, punchy deep impact with a short rumbling decay and scattered dirt, close outdoor foley.",
+      "loop": false,
+      "requested_seconds": 1.25,
+      "seconds": 1.24,
+      "id": "ckoFFde0E20b37lJU6KA",
+      "credits": 6.262499999999999
+    },
+    {
+      "source": "Land4.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "One enormous heavy body landing on packed earth, punchy deep impact with a short rumbling decay and scattered dirt, close outdoor foley.",
+      "loop": false,
+      "requested_seconds": 1.25,
+      "seconds": 1.24,
+      "id": "HsM8AeiqIWHVyEQqMSNT",
+      "credits": 6.262499999999999
+    },
+    {
+      "source": "Meadow1.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Soft steady breeze rustling tall meadow grass at a forest edge with faint distant songbirds, wide quiet stereo outdoor field recording.",
+      "loop": true,
+      "requested_seconds": 15,
+      "seconds": 15,
+      "id": "IflltlL8VxASZnl0CsdK",
+      "credits": 75.14999999999999
+    },
+    {
+      "source": "Meadow2.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Soft steady breeze rustling tall meadow grass at a forest edge with faint distant songbirds, wide quiet stereo outdoor field recording.",
+      "loop": true,
+      "requested_seconds": 15,
+      "seconds": 15,
+      "id": "4xav3CXTJ2CSjyBpOGOj",
+      "credits": 75.14999999999999
+    },
+    {
+      "source": "Meadow3.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Soft steady breeze rustling tall meadow grass at a forest edge with faint distant songbirds, wide quiet stereo outdoor field recording.",
+      "loop": true,
+      "requested_seconds": 15,
+      "seconds": 15,
+      "id": "v86EAY8v9ymrnEOqZTiW",
+      "credits": 75.14999999999999
+    },
+    {
+      "source": "Meadow4.mp3",
+      "model": "eleven_text_to_sound_v3",
+      "prompt": "Soft steady breeze rustling tall meadow grass at a forest edge with faint distant songbirds, wide quiet stereo outdoor field recording.",
+      "loop": true,
+      "requested_seconds": 15,
+      "seconds": 15,
+      "id": "sgPLiYuadrceM1sk1jg0",
+      "credits": 75.14999999999999
+    }
+  ]
+}

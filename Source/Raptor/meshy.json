@@ -1,0 +1,29 @@
+{
+  "geometry": {
+    "ai_model": "meshy-t2.5",
+    "model_type": "smart-topology",
+    "target_polycount": 18000,
+    "pose_mode": "t-pose",
+    "target_formats": [
+      "fbx",
+      "glb"
+    ],
+    "prompt": "Single wild Velociraptor dinosaur, realistic athletic running predator built for a AAA forest adventure game, unobstructed full body. Lean horizontal torso, powerful thighs, raised digitigrade heels, two three-toed feet planted apart with a prominent raised hooked sickle claw on each, narrow tapered snout, slight open jaw with small teeth, fierce recessed eyes and brow ridge, S-curved neck, small swept-back nape quills, fine scales, long slender stiff counterbalancing tail extending straight back. Symmetrical natural neutral biped bind pose, bent knees, short arms held out from body with three distinct curved claws per hand, palms inward. Clean silhouette, separate limbs. Absolutely bare animal only, no gear, saddle, harness, armor, rider, base, scenery or props.",
+    "response_format": "json",
+    "id": "01a27126-e8e2-7039-ab58-1b4a75ea48e2",
+    "credits": 5
+  },
+  "texture": {
+    "preview_task_id": "01a27126-e8e2-7039-ab58-1b4a75ea48e2",
+    "enable_pbr": true,
+    "target_formats": [
+      "glb",
+      "fbx"
+    ],
+    "texture_prompt": "A living wild velociraptor, realistically detailed matte pebbled scales, warm copper and burnt sienna flanks, dark charcoal tiger stripes running diagonally down from its spine and wrapping the long tail, bold black stripe extending from snout across the eye, pale warm ivory throat and belly, vivid golden amber eyes with black pupils, black glossy hooked talons, bone-white teeth, dark rose gums. High contrast natural forest camouflage with clear markings visible at distance. No clothing, equipment, metal, accessories or saddle.",
+    "texture_resolution": "2k",
+    "response_format": "json",
+    "id": "01a27128-8fac-765f-8881-74c43b58bf85",
+    "credits": 10
+  }
+}

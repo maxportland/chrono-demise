@@ -1,0 +1,20 @@
+(event `self.ReceiveTick`
+  (bind Rex (`GameplayStatics.GetPlayerCharacter` 0))
+  (if (`KismetSystemLibrary.IsValid` Rex)
+    (bind Mesh (`Character.Mesh` Rex))
+    (bind LeftFoot (`SceneComponent.GetSocketLocation` Mesh "foot_L"))
+    (if (< (.z LeftFoot) 10.0)
+      (if (not (`self.LeftDown`))
+        (`KismetMaterialLibrary.SetVectorParameterValue` "/Game/Meadow/MPC_Steps.MPC_Steps" "LeftImpact"
+          (`KismetMathLibrary.MakeColor` (.x LeftFoot) (.y LeftFoot) (`GameplayStatics.GetTimeSeconds`) 1.0))
+        (set `self.LeftDown` true))
+      (elif (> (.z LeftFoot) 15.0)
+        (set `self.LeftDown` false)))
+    (bind RightFoot (`SceneComponent.GetSocketLocation` Mesh "foot_R"))
+    (if (< (.z RightFoot) 10.0)
+      (if (not (`self.RightDown`))
+        (`KismetMaterialLibrary.SetVectorParameterValue` "/Game/Meadow/MPC_Steps.MPC_Steps" "RightImpact"
+          (`KismetMathLibrary.MakeColor` (.x RightFoot) (.y RightFoot) (`GameplayStatics.GetTimeSeconds`) 1.0))
+        (set `self.RightDown` true))
+      (elif (> (.z RightFoot) 15.0)
+        (set `self.RightDown` false)))))
