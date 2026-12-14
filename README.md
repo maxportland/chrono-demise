@@ -116,6 +116,8 @@ Use **WASD** to move and the **mouse** to orbit the camera. Hold **Left Shift** 
 
 On the original development Mac, the live project is `~/Documents/Unreal Projects/ChronoDemise/ChronoDemise.uproject`. The Mac build script uses that project when present and otherwise builds the copy in this repository. Git tracks the repository copy only. Local backups and packaged builds stay outside version control.
 
+When syncing changes from the live project, keep the repository’s `AndroidFileServer` editor exclusion and leave any local `SecurityToken` out of `DefaultEngine.ini`. This prevents Unreal Editor from writing a device access token into a tracked file.
+
 The Unreal project and Mac build use `ChronoDemise` internally. The game window, menus and installed app display **Chrono Demise**. The production workspace is `~/projects/chrono-demise`. Keep [Source](Source), [Animations](Animations) and [scripts](scripts) together there so Unreal can find the files when you reimport assets.
 
 ## Velociraptor packs
